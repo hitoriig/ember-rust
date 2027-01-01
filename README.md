@@ -1,2 +1,2 @@
-# ember-rust WIP!
+# WIP!
 
